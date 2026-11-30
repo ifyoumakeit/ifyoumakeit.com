@@ -24,7 +24,7 @@
   "provider": "youtube",
   "provider_id": "b5xpH_muRp0",
   "featured": 0,
-  "views": 8076,
+  "views": 8084,
   "likes": 448,
   "comments": 29
  },
@@ -82,7 +82,7 @@
   "provider": "youtube",
   "provider_id": "jqlpxfz6_FU",
   "featured": 0,
-  "views": 225,
+  "views": 231,
   "likes": 11,
   "comments": 3
  },
@@ -111,7 +111,7 @@
   "provider": "youtube",
   "provider_id": "Y_1aY3-Grfg",
   "featured": 0,
-  "views": 981,
+  "views": 982,
   "likes": 12,
   "comments": 2
  },
@@ -140,7 +140,7 @@
   "provider": "youtube",
   "provider_id": "eNtMuDYGSxA",
   "featured": 0,
-  "views": 270,
+  "views": 271,
   "likes": 3
  },
  {
@@ -154,7 +154,7 @@
   "provider": "youtube",
   "provider_id": "ngYMpRHmJYw",
   "featured": 0,
-  "views": 1271,
+  "views": 1272,
   "likes": 14
  },
  {
@@ -282,7 +282,7 @@
   "provider": "youtube",
   "provider_id": "Vrr_j9jWgF0",
   "featured": 0,
-  "views": 716,
+  "views": 717,
   "likes": 11,
   "comments": 2
  },
@@ -382,7 +382,7 @@
   "provider": "youtube",
   "provider_id": "FqKKRZ4KO_k",
   "featured": 0,
-  "views": 206,
+  "views": 215,
   "likes": 20,
   "comments": 5
  },
@@ -412,7 +412,7 @@
   "provider": "youtube",
   "provider_id": "K08-uspv-Aw",
   "featured": 0,
-  "views": 802,
+  "views": 807,
   "likes": 51,
   "comments": 17
  },
@@ -485,7 +485,7 @@
   "provider_id": "-Adi99RHn8s",
   "featured": 0,
   "views": 1037,
-  "likes": 11
+  "likes": 10
  },
  {
   "id": 35,
@@ -627,7 +627,7 @@
   "provider": "youtube",
   "provider_id": "Zx-MAuMrx14",
   "featured": 0,
-  "views": 2636,
+  "views": 2637,
   "likes": 67,
   "comments": 8
  },
@@ -686,7 +686,7 @@
   "provider": "youtube",
   "provider_id": "t1M2m0tUM20",
   "featured": 0,
-  "views": 989,
+  "views": 990,
   "likes": 23,
   "comments": 22
  },
@@ -981,8 +981,8 @@
   "provider": "youtube",
   "provider_id": "drgz3U7EKnc",
   "featured": 0,
-  "views": 514,
-  "likes": 21,
+  "views": 521,
+  "likes": 22,
   "comments": 4
  },
  {
@@ -1010,7 +1010,7 @@
   "provider": "youtube",
   "provider_id": "r3xSsZZvnjI",
   "featured": 0,
-  "views": 438,
+  "views": 439,
   "likes": 10,
   "comments": 1
  },
@@ -1025,8 +1025,8 @@
   "provider": "youtube",
   "provider_id": "FlrRmGqoMSg",
   "featured": 0,
-  "views": 188036,
-  "likes": 1502,
+  "views": 188127,
+  "likes": 1504,
   "comments": 148
  },
  {
@@ -1164,7 +1164,7 @@
   "provider": "youtube",
   "provider_id": "pk2bevIO2MA",
   "featured": 0,
-  "views": 1892,
+  "views": 1894,
   "likes": 89,
   "comments": 8
  },
@@ -1278,7 +1278,7 @@
   "provider": "youtube",
   "provider_id": "V8V_KnqiEE8",
   "featured": 0,
-  "views": 4623,
+  "views": 4624,
   "likes": 37,
   "comments": 3
  },
@@ -1307,7 +1307,7 @@
   "provider": "youtube",
   "provider_id": "1lDgls6R-f0",
   "featured": 0,
-  "views": 5111,
+  "views": 5113,
   "likes": 51,
   "comments": 2
  },
@@ -1363,7 +1363,7 @@
   "provider": "youtube",
   "provider_id": "YT9XwEQV-Ps",
   "featured": 0,
-  "views": 21810,
+  "views": 21820,
   "likes": 178,
   "comments": 29,
   "publish": 0
@@ -1465,7 +1465,7 @@
   "provider": "youtube",
   "provider_id": "6j3sXNpwmmc",
   "featured": 0,
-  "views": 11709,
+  "views": 11711,
   "likes": 174,
   "comments": 10
  },
@@ -1553,8 +1553,8 @@
   "provider": "youtube",
   "provider_id": "PcSIdD5DJI4",
   "featured": 0,
-  "views": 423,
-  "likes": 3
+  "views": 426,
+  "likes": 4
  },
  {
   "id": 113,
@@ -1596,7 +1596,7 @@
   "provider": "youtube",
   "provider_id": "FtWcDaxDCBE",
   "featured": 0,
-  "views": 25497,
+  "views": 25510,
   "likes": 199,
   "comments": 29
  },
@@ -1625,7 +1625,7 @@
   "provider": "youtube",
   "provider_id": "tgb_-AmFpMA",
   "featured": 0,
-  "views": 648,
+  "views": 650,
   "likes": 4
  },
  {
@@ -1750,9 +1750,9 @@
   "provider": "youtube",
   "provider_id": "6XkXquseBrY",
   "featured": 0,
-  "views": 235,
+  "views": 238,
   "publish": 1,
-  "likes": 11,
+  "likes": 12,
   "comments": 3
  },
  {
@@ -1766,7 +1766,7 @@
   "provider": "youtube",
   "provider_id": "7fv3EAqUOTI",
   "featured": 0,
-  "views": 541,
+  "views": 544,
   "likes": 8,
   "comments": 1
  },
@@ -1796,7 +1796,7 @@
   "provider": "youtube",
   "provider_id": "XMSAQ0qUZRs",
   "featured": 0,
-  "views": 500,
+  "views": 501,
   "likes": 10,
   "comments": 1
  },
@@ -1825,7 +1825,7 @@
   "provider": "youtube",
   "provider_id": "yhUYMoHWEOQ",
   "featured": 0,
-  "views": 601,
+  "views": 603,
   "likes": 11,
   "comments": 1
  },
@@ -1896,7 +1896,7 @@
   "provider": "youtube",
   "provider_id": "opXEiYFCxfM",
   "featured": 0,
-  "views": 101,
+  "views": 102,
   "likes": 1
  },
  {
@@ -1995,7 +1995,7 @@
   "provider": "youtube",
   "provider_id": "0XeqmeLf_dc",
   "featured": 0,
-  "views": 7138,
+  "views": 7145,
   "likes": 148,
   "comments": 14
  },
@@ -2024,8 +2024,8 @@
   "provider": "youtube",
   "provider_id": "mNAZqwcEppo",
   "featured": 0,
-  "views": 56771,
-  "likes": 1423,
+  "views": 56908,
+  "likes": 1424,
   "comments": 79
  },
  {
@@ -2054,7 +2054,7 @@
   "provider": "youtube",
   "provider_id": "8OZB4c6x-ws",
   "featured": 0,
-  "views": 1169,
+  "views": 1170,
   "likes": 17,
   "comments": 6
  },
@@ -2097,8 +2097,8 @@
   "provider": "youtube",
   "provider_id": "ovmITcaVeJ0",
   "featured": 0,
-  "views": 675700,
-  "likes": 6084,
+  "views": 676022,
+  "likes": 6087,
   "comments": 434,
   "publish": 1
  },
@@ -2127,7 +2127,7 @@
   "provider": "youtube",
   "provider_id": "gwvJTl1kJPw",
   "featured": 0,
-  "views": 9742,
+  "views": 9744,
   "likes": 102,
   "comments": 14
  },
@@ -2142,7 +2142,7 @@
   "provider": "youtube",
   "provider_id": "LwBHrl_96Ig",
   "featured": 0,
-  "views": 3241,
+  "views": 3249,
   "likes": 84,
   "comments": 6
  },
@@ -2157,7 +2157,7 @@
   "provider": "youtube",
   "provider_id": "0S8KCdtwrSg",
   "featured": 0,
-  "views": 994,
+  "views": 995,
   "likes": 15
  },
  {
@@ -2201,7 +2201,7 @@
   "provider": "youtube",
   "provider_id": "Vf-zuxp3i00",
   "featured": 0,
-  "views": 3669,
+  "views": 3673,
   "likes": 61,
   "comments": 5
  },
@@ -2230,7 +2230,7 @@
   "provider": "youtube",
   "provider_id": "1tiswQ2yhNs",
   "featured": 0,
-  "views": 113616,
+  "views": 113670,
   "likes": 1001,
   "comments": 104
  },
@@ -2274,7 +2274,7 @@
   "provider": "youtube",
   "provider_id": "ySJkypkWZcA",
   "featured": 0,
-  "views": 6570,
+  "views": 6573,
   "likes": 46,
   "comments": 5
  },
@@ -2289,7 +2289,7 @@
   "provider": "youtube",
   "provider_id": "7onIHNHqZR8",
   "featured": 0,
-  "views": 1835,
+  "views": 1836,
   "likes": 36,
   "comments": 2
  },
@@ -2333,8 +2333,8 @@
   "provider": "youtube",
   "provider_id": "8gPFjkbQhrU",
   "featured": 0,
-  "views": 3821,
-  "likes": 189,
+  "views": 3872,
+  "likes": 194,
   "comments": 13
  },
  {
@@ -2363,8 +2363,8 @@
   "provider": "youtube",
   "provider_id": "YyZQp49U5U4",
   "featured": 0,
-  "views": 264579,
-  "likes": 2805,
+  "views": 264911,
+  "likes": 2810,
   "comments": 241
  },
  {
@@ -2378,8 +2378,8 @@
   "provider": "youtube",
   "provider_id": "rdR3oJ2ETCA",
   "featured": 0,
-  "views": 11658,
-  "likes": 178,
+  "views": 11679,
+  "likes": 179,
   "comments": 17
  },
  {
@@ -2393,7 +2393,7 @@
   "provider": "youtube",
   "provider_id": "xnZIpSNmGiQ",
   "featured": 0,
-  "views": 123,
+  "views": 126,
   "publish": 1,
   "likes": 9,
   "comments": 2
@@ -2409,7 +2409,7 @@
   "provider": "youtube",
   "provider_id": "aZJVf-2knMU",
   "featured": 0,
-  "views": 33300,
+  "views": 33349,
   "likes": 1068,
   "comments": 37
  },
@@ -2484,7 +2484,7 @@
   "provider_id": "UYOy-7awGQc",
   "featured": 0,
   "views": 1519,
-  "likes": 28,
+  "likes": 27,
   "comments": 3
  },
  {
@@ -2554,9 +2554,9 @@
   "provider": "youtube",
   "provider_id": "UWOA0wpixH4",
   "featured": 0,
-  "views": 1774,
-  "likes": 58,
-  "comments": 20
+  "views": 1779,
+  "likes": 57,
+  "comments": 21
  },
  {
   "id": 187,
@@ -2611,7 +2611,7 @@
   "provider": "youtube",
   "provider_id": "PGm3q2CsCoY",
   "featured": 0,
-  "views": 96,
+  "views": 97,
   "publish": 1,
   "likes": 3,
   "comments": 2
@@ -2669,7 +2669,7 @@
   "provider": "youtube",
   "provider_id": "VABoejxmo9U",
   "featured": 0,
-  "views": 7547,
+  "views": 7550,
   "likes": 263,
   "comments": 16,
   "publish": 1
@@ -2700,7 +2700,7 @@
   "provider": "youtube",
   "provider_id": "71v6IR44BGM",
   "featured": 0,
-  "views": 1204,
+  "views": 1209,
   "likes": 20,
   "comments": 1
  },
@@ -2715,7 +2715,7 @@
   "provider": "youtube",
   "provider_id": "xQNmEQHkSkg",
   "featured": 0,
-  "views": 11115,
+  "views": 11118,
   "likes": 108,
   "comments": 12
  },
@@ -2743,7 +2743,7 @@
   "provider": "youtube",
   "provider_id": "I7NA4PcKT1Y",
   "featured": 0,
-  "views": 148066,
+  "views": 148118,
   "likes": 1055,
   "comments": 124
  },
@@ -2775,8 +2775,8 @@
   "provider": "youtube",
   "provider_id": "f_lSUtiS8P8",
   "featured": 0,
-  "views": 90031,
-  "likes": 872,
+  "views": 90085,
+  "likes": 873,
   "comments": 98
  },
  {
@@ -2790,7 +2790,7 @@
   "provider": "youtube",
   "provider_id": "I_pXzy-Umrw",
   "featured": 0,
-  "views": 16579,
+  "views": 16593,
   "likes": 181,
   "comments": 10
  },
@@ -2818,7 +2818,7 @@
   "provider": "youtube",
   "provider_id": "InD8xY268FY",
   "featured": 0,
-  "views": 99489,
+  "views": 99529,
   "likes": 739,
   "comments": 52
  },
@@ -2833,7 +2833,7 @@
   "provider": "youtube",
   "provider_id": "C36sE3rcKS8",
   "featured": 0,
-  "views": 42664,
+  "views": 42678,
   "likes": 358,
   "comments": 49
  },
@@ -2861,8 +2861,8 @@
   "provider": "youtube",
   "provider_id": "KcfkAB6o6e0",
   "featured": 0,
-  "views": 115181,
-  "likes": 840,
+  "views": 115220,
+  "likes": 841,
   "comments": 55
  },
  {
@@ -2876,7 +2876,7 @@
   "provider": "youtube",
   "provider_id": "BNhrN4Y68l8",
   "featured": 0,
-  "views": 34512,
+  "views": 34526,
   "likes": 319,
   "comments": 34
  },
@@ -2891,7 +2891,7 @@
   "provider": "youtube",
   "provider_id": "U9dISWLrO7Y",
   "featured": 0,
-  "views": 6345,
+  "views": 6355,
   "likes": 95,
   "comments": 9
  },
@@ -2919,7 +2919,7 @@
   "provider": "youtube",
   "provider_id": "gM2xoTcXCAs",
   "featured": 0,
-  "views": 104,
+  "views": 105,
   "location": "Fest",
   "publish": 1,
   "likes": 5,
@@ -2962,8 +2962,8 @@
   "provider": "youtube",
   "provider_id": "zgRsaHrKLK0",
   "featured": 0,
-  "views": 15454,
-  "likes": 214,
+  "views": 15484,
+  "likes": 215,
   "comments": 19
  },
  {
@@ -3003,7 +3003,7 @@
   "provider": "youtube",
   "provider_id": "HPa1rWIcEz8",
   "featured": 0,
-  "views": 123,
+  "views": 128,
   "publish": 1,
   "likes": 9,
   "comments": 1
@@ -3073,7 +3073,7 @@
   "provider": "youtube",
   "provider_id": "ICzQHjVwxVs",
   "featured": 0,
-  "views": 89,
+  "views": 92,
   "publish": 1,
   "likes": 8,
   "comments": 5
@@ -3102,7 +3102,7 @@
   "provider": "youtube",
   "provider_id": "F4npe_KL66o",
   "featured": 0,
-  "views": 83,
+  "views": 85,
   "publish": 1,
   "likes": 4,
   "comments": 3
@@ -3251,7 +3251,7 @@
   "provider": "youtube",
   "provider_id": "S8geT-Xs-hI",
   "featured": 0,
-  "views": 63,
+  "views": 65,
   "publish": 1,
   "likes": 7,
   "comments": 1
@@ -3281,7 +3281,7 @@
   "provider": "youtube",
   "provider_id": "XXqE58_bum8",
   "featured": 0,
-  "views": 415,
+  "views": 418,
   "likes": 25,
   "comments": 7
  },
@@ -3309,8 +3309,8 @@
   "provider": "youtube",
   "provider_id": "PB0hxYUxZLQ",
   "featured": 0,
-  "views": 2545,
-  "likes": 141,
+  "views": 2572,
+  "likes": 142,
   "comments": 13
  },
  {
@@ -3435,7 +3435,7 @@
   "provider": "youtube",
   "provider_id": "ebT3ki-TSjI",
   "featured": 0,
-  "views": 14829,
+  "views": 14838,
   "likes": 113,
   "comments": 7
  },
@@ -3463,8 +3463,8 @@
   "provider": "youtube",
   "provider_id": "TtzTk11hj64",
   "featured": 0,
-  "views": 759,
-  "likes": 52,
+  "views": 767,
+  "likes": 53,
   "comments": 6
  },
  {
@@ -3491,8 +3491,8 @@
   "provider": "youtube",
   "provider_id": "Ultw3TPcZE8",
   "featured": 0,
-  "views": 191044,
-  "likes": 1697,
+  "views": 191097,
+  "likes": 1698,
   "comments": 135
  },
  {
@@ -3506,7 +3506,7 @@
   "provider": "youtube",
   "provider_id": "_9Q_IT_SMD4",
   "featured": 0,
-  "views": 52,
+  "views": 54,
   "publish": 1,
   "location": "Death By Audio",
   "likes": 5,
@@ -3616,7 +3616,7 @@
   "provider": "youtube",
   "provider_id": "p8MqS6yv6zM",
   "featured": 0,
-  "views": 6710,
+  "views": 6711,
   "likes": 43,
   "comments": 4
  },
@@ -3644,7 +3644,7 @@
   "provider": "youtube",
   "provider_id": "FxvsFUV8aj4",
   "featured": 0,
-  "views": 15995,
+  "views": 16003,
   "likes": 135,
   "comments": 15
  },
@@ -3672,7 +3672,7 @@
   "provider": "youtube",
   "provider_id": "vJK40W1Y3gs",
   "featured": 0,
-  "views": 65663,
+  "views": 65685,
   "likes": 399,
   "comments": 42
  },
@@ -3765,7 +3765,7 @@
   "provider": "youtube",
   "provider_id": "NtSrp_6BTVY",
   "featured": 0,
-  "views": 43,
+  "views": 46,
   "publish": 1,
   "likes": 2
  },
@@ -3848,7 +3848,7 @@
   "provider": "youtube",
   "provider_id": "SsiKIBSOebo",
   "featured": 0,
-  "views": 7000,
+  "views": 7007,
   "likes": 71,
   "comments": 4
  },
@@ -3891,7 +3891,7 @@
   "provider": "youtube",
   "provider_id": "QO2tIOrZVa4",
   "featured": 0,
-  "views": 65795,
+  "views": 65802,
   "likes": 243,
   "comments": 22
  },
@@ -3906,7 +3906,7 @@
   "provider": "youtube",
   "provider_id": "l_nJcMVynsk",
   "featured": 0,
-  "views": 11076,
+  "views": 11079,
   "likes": 71,
   "comments": 4
  },
@@ -3921,7 +3921,7 @@
   "provider": "youtube",
   "provider_id": "Qd14L_0lvRU",
   "featured": 0,
-  "views": 92,
+  "views": 94,
   "publish": 1,
   "likes": 9,
   "comments": 3
@@ -3937,8 +3937,8 @@
   "provider": "youtube",
   "provider_id": "mNAZqwcEppo",
   "featured": 0,
-  "views": 56771,
-  "likes": 1423,
+  "views": 56908,
+  "likes": 1424,
   "comments": 79
  },
  {
@@ -3996,7 +3996,7 @@
   "provider": "youtube",
   "provider_id": "2BVfMmWGmNo",
   "featured": 0,
-  "views": 9181,
+  "views": 9184,
   "likes": 58,
   "comments": 13
  },
@@ -4065,7 +4065,7 @@
   "provider": "youtube",
   "provider_id": "tKItTPT_pY4",
   "featured": 0,
-  "views": 16472,
+  "views": 16473,
   "likes": 73,
   "comments": 6
  },
@@ -4080,7 +4080,7 @@
   "provider": "youtube",
   "provider_id": "2LyPPNbvm-I",
   "featured": 0,
-  "views": 9039,
+  "views": 9042,
   "likes": 59,
   "comments": 8
  },
@@ -4110,7 +4110,7 @@
   "provider": "youtube",
   "provider_id": "USei-JDO7Ac",
   "featured": 0,
-  "views": 44948,
+  "views": 44954,
   "likes": 392,
   "comments": 37
  },
@@ -4138,7 +4138,7 @@
   "provider": "youtube",
   "provider_id": "T1QcrEoR9XU",
   "featured": 0,
-  "views": 5179,
+  "views": 5180,
   "likes": 68,
   "comments": 6
  },
@@ -4153,7 +4153,7 @@
   "provider": "youtube",
   "provider_id": "ssP6IH6ehQQ",
   "featured": 0,
-  "views": 38096,
+  "views": 38111,
   "likes": 203,
   "comments": 20
  },
@@ -4183,7 +4183,7 @@
   "provider": "youtube",
   "provider_id": "2sv5kfRd_s0",
   "featured": 0,
-  "views": 2757,
+  "views": 2758,
   "likes": 12,
   "comments": 1
  },
@@ -4213,7 +4213,7 @@
   "provider": "youtube",
   "provider_id": "QO2tIOrZVa4",
   "featured": 0,
-  "views": 65795,
+  "views": 65802,
   "likes": 243,
   "comments": 22
  },
@@ -4228,7 +4228,7 @@
   "provider": "youtube",
   "provider_id": "LGmIUYwJaCo",
   "featured": 0,
-  "views": 3548,
+  "views": 3549,
   "likes": 25,
   "comments": 8
  },
@@ -4243,7 +4243,7 @@
   "provider": "youtube",
   "provider_id": "8PDRko4M6MQ",
   "featured": 0,
-  "views": 49709,
+  "views": 49730,
   "likes": 440,
   "comments": 29
  },
@@ -4258,7 +4258,7 @@
   "provider": "youtube",
   "provider_id": "y457H7uw0PM",
   "featured": 0,
-  "views": 9644,
+  "views": 9646,
   "likes": 104,
   "comments": 9
  },
@@ -4273,7 +4273,7 @@
   "provider": "youtube",
   "provider_id": "UurnPl_YsGE",
   "featured": 0,
-  "views": 44648,
+  "views": 44661,
   "likes": 282,
   "comments": 24
  },
@@ -4288,7 +4288,7 @@
   "provider": "youtube",
   "provider_id": "91ATaE3_Wt4",
   "featured": 0,
-  "views": 34041,
+  "views": 34048,
   "likes": 310,
   "comments": 19
  },
@@ -4303,7 +4303,7 @@
   "provider": "youtube",
   "provider_id": "-w3Y9DPFVz4",
   "featured": 0,
-  "views": 8133,
+  "views": 8136,
   "likes": 41,
   "comments": 3
  },
@@ -4318,7 +4318,7 @@
   "provider": "youtube",
   "provider_id": "UKy3Qo5S7hw",
   "featured": 0,
-  "views": 4410,
+  "views": 4415,
   "likes": 40,
   "comments": 11
  },
@@ -4364,7 +4364,7 @@
   "provider": "youtube",
   "provider_id": "9zcldgq-KsY",
   "featured": 0,
-  "views": 5270,
+  "views": 5273,
   "likes": 50,
   "comments": 7
  },
@@ -4379,7 +4379,7 @@
   "provider": "youtube",
   "provider_id": "PEobSkJ6BoU",
   "featured": 0,
-  "views": 53281,
+  "views": 53294,
   "likes": 384,
   "comments": 54
  },
@@ -4394,7 +4394,7 @@
   "provider": "youtube",
   "provider_id": "RthN_ItDzCU",
   "featured": 0,
-  "views": 5675,
+  "views": 5678,
   "likes": 31,
   "comments": 4
  },
@@ -4424,8 +4424,8 @@
   "provider": "youtube",
   "provider_id": "1jSs2DDia4E",
   "featured": 0,
-  "views": 30120,
-  "likes": 139,
+  "views": 30125,
+  "likes": 140,
   "comments": 15
  },
  {
@@ -4454,7 +4454,7 @@
   "provider": "youtube",
   "provider_id": "lbnop7IpsCM",
   "featured": 0,
-  "views": 16054,
+  "views": 16055,
   "likes": 116,
   "comments": 24
  },
@@ -4483,7 +4483,7 @@
   "provider": "youtube",
   "provider_id": "pYksOCzyVNw",
   "featured": 0,
-  "views": 54883,
+  "views": 54902,
   "likes": 265,
   "comments": 28
  },
@@ -4528,8 +4528,8 @@
   "provider": "youtube",
   "provider_id": "6JqMe1DC2SQ",
   "featured": 0,
-  "views": 43946,
-  "likes": 348,
+  "views": 43969,
+  "likes": 350,
   "comments": 36
  },
  {
@@ -4543,8 +4543,8 @@
   "provider": "youtube",
   "provider_id": "kV8N0IpZ6rE",
   "featured": 0,
-  "views": 23018,
-  "likes": 187,
+  "views": 23024,
+  "likes": 188,
   "comments": 34
  },
  {
@@ -4588,8 +4588,8 @@
   "provider": "youtube",
   "provider_id": "6oFC7kTKi7c",
   "featured": 0,
-  "views": 44382,
-  "likes": 831,
+  "views": 44419,
+  "likes": 832,
   "comments": 41
  },
  {
@@ -4617,7 +4617,7 @@
   "provider": "youtube",
   "provider_id": "9YhOZEn1xjU",
   "featured": 0,
-  "views": 23485,
+  "views": 23486,
   "likes": 173,
   "comments": 11
  },
@@ -4662,8 +4662,8 @@
   "provider": "youtube",
   "provider_id": "A1dkKAFzDNQ",
   "featured": 0,
-  "views": 203203,
-  "likes": 2261,
+  "views": 203286,
+  "likes": 2262,
   "comments": 183
  },
  {
@@ -4692,7 +4692,7 @@
   "provider": "youtube",
   "provider_id": "Q-6hbQzl5lI",
   "featured": 0,
-  "views": 43736,
+  "views": 43739,
   "likes": 328,
   "comments": 27
  },
@@ -4707,7 +4707,7 @@
   "provider": "youtube",
   "provider_id": "3eYp5SXVXIA",
   "featured": 0,
-  "views": 8227,
+  "views": 8228,
   "likes": 72,
   "comments": 8
  },
@@ -4722,7 +4722,7 @@
   "provider": "youtube",
   "provider_id": "b-ClkyAeRjs",
   "featured": 0,
-  "views": 37464,
+  "views": 37487,
   "likes": 314,
   "comments": 56
  },
@@ -4750,7 +4750,7 @@
   "provider": "youtube",
   "provider_id": "aUAuGq-7yNo",
   "featured": 0,
-  "views": 10871,
+  "views": 10876,
   "likes": 123,
   "comments": 13
  },
@@ -4780,7 +4780,7 @@
   "provider": "youtube",
   "provider_id": "c4B0J3bKfG0",
   "featured": 0,
-  "views": 61066,
+  "views": 61080,
   "likes": 334,
   "comments": 20
  },
@@ -4795,7 +4795,7 @@
   "provider": "youtube",
   "provider_id": "HPCsb9aL3Aw",
   "featured": 0,
-  "views": 64597,
+  "views": 64599,
   "likes": 551,
   "comments": 49
  },
@@ -4810,7 +4810,7 @@
   "provider": "youtube",
   "provider_id": "wM0ICwIBgJo",
   "featured": 0,
-  "views": 14459,
+  "views": 14462,
   "likes": 98,
   "comments": 37
  },
@@ -4825,7 +4825,7 @@
   "provider": "youtube",
   "provider_id": "YBZOg9VuZKo",
   "featured": 0,
-  "views": 6588,
+  "views": 6589,
   "likes": 53,
   "comments": 10
  },
@@ -4840,8 +4840,8 @@
   "provider": "youtube",
   "provider_id": "1NR_Q8SFE34",
   "featured": 0,
-  "views": 38709,
-  "likes": 736,
+  "views": 38746,
+  "likes": 738,
   "comments": 24
  },
  {
@@ -4870,7 +4870,7 @@
   "provider": "youtube",
   "provider_id": "R5WNAde-nbw",
   "featured": 0,
-  "views": 6959,
+  "views": 6960,
   "likes": 84,
   "comments": 10
  },
@@ -4915,7 +4915,7 @@
   "provider": "youtube",
   "provider_id": "why69fklcIs",
   "featured": 0,
-  "views": 7950,
+  "views": 7952,
   "likes": 92,
   "comments": 9
  },
@@ -4943,7 +4943,7 @@
   "provider": "youtube",
   "provider_id": "PCCBIP2GSvs",
   "featured": 0,
-  "views": 27323,
+  "views": 27339,
   "likes": 272,
   "comments": 24
  },
@@ -4958,7 +4958,7 @@
   "provider": "youtube",
   "provider_id": "JtZ-snUy0EM",
   "featured": 0,
-  "views": 7828,
+  "views": 7830,
   "likes": 90,
   "comments": 10
  },
@@ -5003,7 +5003,7 @@
   "provider": "youtube",
   "provider_id": "iVUXxkhBcCg",
   "featured": 0,
-  "views": 29091,
+  "views": 29107,
   "likes": 394,
   "comments": 23
  },
@@ -5018,7 +5018,7 @@
   "provider": "youtube",
   "provider_id": "JvuG86qGmuI",
   "featured": 0,
-  "views": 15732,
+  "views": 15747,
   "likes": 207,
   "comments": 15
  },
@@ -5033,7 +5033,7 @@
   "provider": "youtube",
   "provider_id": "yjNc9-3rtag",
   "featured": 0,
-  "views": 15697,
+  "views": 15698,
   "likes": 148,
   "comments": 13
  },
@@ -5048,7 +5048,7 @@
   "provider": "youtube",
   "provider_id": "5qxaIWVjs6w",
   "featured": 0,
-  "views": 41455,
+  "views": 41474,
   "likes": 304,
   "comments": 36
  },
@@ -5063,7 +5063,7 @@
   "provider": "youtube",
   "provider_id": "Z9n5vFtjlxY",
   "featured": 0,
-  "views": 25011,
+  "views": 25014,
   "likes": 270,
   "comments": 31
  },
@@ -5078,7 +5078,7 @@
   "provider": "youtube",
   "provider_id": "Gl9xPWrDuFA",
   "featured": 0,
-  "views": 85514,
+  "views": 85551,
   "likes": 778,
   "comments": 83
  },
@@ -5093,7 +5093,7 @@
   "provider": "youtube",
   "provider_id": "wKKqFMTpGHc",
   "featured": 0,
-  "views": 205656,
+  "views": 205751,
   "likes": 1696,
   "comments": 95
  },
@@ -5138,7 +5138,7 @@
   "provider": "youtube",
   "provider_id": "aPstyAzQD_U",
   "featured": 0,
-  "views": 54011,
+  "views": 54021,
   "likes": 433,
   "comments": 35
  },
@@ -5168,7 +5168,7 @@
   "provider": "youtube",
   "provider_id": "rPijTlBPCOA",
   "featured": 0,
-  "views": 3050,
+  "views": 3053,
   "likes": 32,
   "comments": 2
  },
@@ -5183,7 +5183,7 @@
   "provider": "youtube",
   "provider_id": "nwtyS9qqIis",
   "featured": 0,
-  "views": 21092,
+  "views": 21121,
   "likes": 239,
   "comments": 1
  },
@@ -5198,7 +5198,7 @@
   "provider": "youtube",
   "provider_id": "59Ya-jUJQKA",
   "featured": 0,
-  "views": 161339,
+  "views": 161388,
   "likes": 1165,
   "comments": 95
  },
@@ -5226,8 +5226,8 @@
   "provider": "youtube",
   "provider_id": "IN5lc3vFWyA",
   "featured": 0,
-  "views": 268562,
-  "likes": 2469,
+  "views": 268679,
+  "likes": 2470,
   "comments": 151
  },
  {
@@ -5241,7 +5241,7 @@
   "provider": "youtube",
   "provider_id": "E_2CmdZGxl8",
   "featured": 0,
-  "views": 25006,
+  "views": 25011,
   "likes": 240,
   "comments": 15
  },
@@ -5256,7 +5256,7 @@
   "provider": "youtube",
   "provider_id": "009HvA79J_8",
   "featured": 0,
-  "views": 24368,
+  "views": 24379,
   "likes": 246,
   "comments": 34
  },
@@ -5271,8 +5271,8 @@
   "provider": "youtube",
   "provider_id": "o0NUsi9a9mk",
   "featured": 1,
-  "views": 187492,
-  "likes": 2013,
+  "views": 187607,
+  "likes": 2014,
   "comments": 195
  },
  {
@@ -5286,7 +5286,7 @@
   "provider": "youtube",
   "provider_id": "HrBp6V5AHK8",
   "featured": 0,
-  "views": 23873,
+  "views": 23880,
   "likes": 232,
   "comments": 13
  },
@@ -5301,7 +5301,7 @@
   "provider": "youtube",
   "provider_id": "h7DU50-lBME",
   "featured": 0,
-  "views": 48737,
+  "views": 48747,
   "likes": 353,
   "comments": 44
  },
@@ -5316,7 +5316,7 @@
   "provider": "youtube",
   "provider_id": "bQA9jb2RCA8",
   "featured": 0,
-  "views": 9229,
+  "views": 9230,
   "likes": 68,
   "comments": 7
  },
@@ -5331,7 +5331,7 @@
   "provider": "youtube",
   "provider_id": "lM2Uh7BQztY",
   "featured": 0,
-  "views": 36165,
+  "views": 36173,
   "likes": 284,
   "comments": 24
  },
@@ -5346,7 +5346,7 @@
   "provider": "youtube",
   "provider_id": "uZZLY0VMrnI",
   "featured": 0,
-  "views": 5161,
+  "views": 5166,
   "likes": 30,
   "comments": 1
  },
@@ -5361,7 +5361,7 @@
   "provider": "youtube",
   "provider_id": "25JR0DZ5d7w",
   "featured": 0,
-  "views": 12087,
+  "views": 12089,
   "likes": 79,
   "comments": 19
  },
@@ -5376,7 +5376,7 @@
   "provider": "youtube",
   "provider_id": "t5kFAjqlQik",
   "featured": 0,
-  "views": 42303,
+  "views": 42316,
   "likes": 408,
   "comments": 30
  },
@@ -5391,7 +5391,7 @@
   "provider": "youtube",
   "provider_id": "SyU03olZem4",
   "featured": 0,
-  "views": 1636,
+  "views": 1638,
   "likes": 25,
   "comments": 2
  },
@@ -5406,7 +5406,7 @@
   "provider": "youtube",
   "provider_id": "vqbUJg6Z4v8",
   "featured": 0,
-  "views": 32616,
+  "views": 32643,
   "likes": 337,
   "comments": 20
  },
@@ -5421,7 +5421,7 @@
   "provider": "youtube",
   "provider_id": "hGh1qmYL2OY",
   "featured": 0,
-  "views": 8271,
+  "views": 8276,
   "likes": 116,
   "comments": 7
  },
@@ -5436,8 +5436,8 @@
   "provider": "youtube",
   "provider_id": "nnejcdPuMIg",
   "featured": 0,
-  "views": 3662,
-  "likes": 62,
+  "views": 3676,
+  "likes": 63,
   "comments": 8
  },
  {
@@ -5451,7 +5451,7 @@
   "provider": "youtube",
   "provider_id": "yJmNU9xHv4w",
   "featured": 0,
-  "views": 29384,
+  "views": 29399,
   "likes": 279,
   "comments": 45
  },
@@ -5466,7 +5466,7 @@
   "provider": "youtube",
   "provider_id": "59TPB1wDdaM",
   "featured": 0,
-  "views": 8096,
+  "views": 8097,
   "likes": 90,
   "comments": 4
  },
@@ -5481,7 +5481,7 @@
   "provider": "youtube",
   "provider_id": "qwribC5H6EA",
   "featured": 0,
-  "views": 26904,
+  "views": 26907,
   "likes": 456,
   "comments": 39,
   "publish": 1
@@ -5497,7 +5497,7 @@
   "provider": "youtube",
   "provider_id": "ql5X2X1uvac",
   "featured": 0,
-  "views": 3127,
+  "views": 3128,
   "likes": 26,
   "comments": 3
  },
@@ -5512,7 +5512,7 @@
   "provider": "youtube",
   "provider_id": "9KjGMy2PY9A",
   "featured": 0,
-  "views": 3846,
+  "views": 3847,
   "likes": 44,
   "comments": 4
  },
@@ -5527,7 +5527,7 @@
   "provider": "youtube",
   "provider_id": "KKbAl1G-lvU",
   "featured": 0,
-  "views": 7997,
+  "views": 7999,
   "likes": 83,
   "comments": 7
  },
@@ -5542,7 +5542,7 @@
   "provider": "youtube",
   "provider_id": "vJCU9MsvoQM",
   "featured": 0,
-  "views": 525,
+  "views": 527,
   "likes": 36,
   "comments": 3
  },
